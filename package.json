@@ -18,7 +18,8 @@
     "typecheck": "tsc -p tsconfig.test.json",
     "test": "node --import tsx --test \"src/**/*.test.ts\"",
     "lint": "biome check src",
-    "format": "biome check --write src",
+    "format": "bun fmt --no-script src",
+    "format:check": "bun fmt --no-script --check src",
     "prepublishOnly": "npm run build"
   },
   "repository": {
